@@ -1,5 +1,5 @@
 # Splash Text
-SM:R adds a Splash Text system that can automatically be applied to any mod menu logo. It randomly adds its own splash texts based on localization keys.
+SM:R adds a Splash Text system that can automatically be applied to any mod menu logo. It automatically adds its own splash texts based on localization keys.
 
 ## Adding Splash Texts (automatically)
 Splash Texts are automatically registered if their key contains `".Splashes."`. A valid key would be something like `"Mods.SteviesModRedux.Splashes.Example"`.
